@@ -144,48 +144,8 @@ run it"*.
 
 ## Tools
 
-A selection. Each server lists all of its tools to your MCP client, with full descriptions.
-
-**`cs2-client`, the game**
-
-| Tool | What it does |
-|---|---|
-| `session_status` | game build, connection, which tool groups are available |
-| `game_state` | local player: map, position, view angles, health, active weapon |
-| `radar` | players, bomb and hostages, projected onto the map overview |
-| `game_rules` | round and warmup state, round times, bomb planted |
-| `entity_find` | find entities in the running game by class or name |
-| `console_exec`, `console_tail`, `cvar_get` | run console commands, read the console and cvars |
-| `setpos`, `look_at`, `input_set`, `input_sequence` | teleport, aim and press buttons, as a player would |
-| `fire_weapon`, `select_weapon`, `use_entity` | shoot, switch weapons, press use on an entity |
-| `game_snapshot`, `game_restore`, `round_start` | save and restore the player's state; put the round in a known state |
-| `screenshot`, `observe`, `ocr` | capture the game view and read text from it |
-| `game_test` | declarative in-game test: setup, steps, expectations, teardown (JUnit output) |
-| `demo_record_start`, `demo_record_stop` | record a SourceTV demo |
-
-**`cs2-hammer`, the Workshop Tools**
-
-| Tool | What it does |
-|---|---|
-| `new_map`, `open_map`, `save_map` | create, open and save Hammer maps |
-| `create_block`, `create_mesh`, `extrude_mesh_face`, `bevel_mesh_edges`, `dissolve_mesh_edges`, `collapse_mesh_edges`, `connect_mesh_edges`, `fill_mesh_holes`, `collapse_mesh_faces`, `thicken_mesh_faces`, `quad_slice_mesh_faces`, `flip_mesh_faces`, `remove_bad_mesh_faces`, `set_mesh_edge_normals`, `extrude_mesh_edges`, `extend_mesh_edges`, `smooth_mesh_edges`, `merge_mesh_vertices`, `bevel_mesh_vertices`, `combine_mesh_faces`, `set_mesh_subdivision_level`, `bake_mesh_subdivision`, `flip_mesh_face_textures`, `detach_mesh_faces`, `rotate_mesh_face_textures`, `weld_mesh_edge_uvs`, `split_mesh_edges`, `radial_align_mesh_edges`, `radial_align_mesh_faces`, `connect_mesh_vertices`, `shift_mesh_face_textures`, `align_mesh_face_textures_to_cylinder`, `recompute_mesh_subdivision_uvs`, `set_mesh_material`, `align_texture` | build and texture geometry |
-| `set_node_transform`, `set_node_origin`, `bake_node_transform` | move, rotate and scale nodes; move a node's origin (Set Origin To Pivot, Center Origin); freeze its transform (Freeze Transform, Freeze Rotation) |
-| `apply_layout` | build many meshes and entities from one JSON layout |
-| `create_entities`, `set_entity_keyvalues`, `add_entity_connections` | place entities and wire their inputs/outputs, checked against the FGD |
-| `set_saved_keyvalues` | change keyvalues in a saved map Hammer does not have open (no close and reopen of the open map) |
-| `create_props`, `list_models`, `find_assets` | find models, materials, sounds, particles and place props |
-| `create_trigger`, `create_sound_entities`, `prefab` | triggers, sound entities, prefabs |
-| `look`, `render_view` | see the map: framed images of a target, renders from any camera |
-| `get_selection`, `set_selection` | read or change what's selected in Hammer (nodes, faces, vertices, edges) |
-| `hammer_commands`, `hammer_command`, `hammer_tool` | look up and run Hammer's own commands (what a key or menu entry does), read the active tool |
-| `group_nodes`, `parent_nodes`, `edit_paths`, `collapse_nodes`, `merge_meshes`, `mesh_face_command`, `mesh_edge_command`, `convert_nodes`, `configure_nodes`, `attach_nodes` | Hammer's group, parent, path, prefab, mesh merge, face, edge, conversion, configuration and pin commands on the nodes, faces or edges named |
-| `check_map`, `fix_map_problems`, `create_cordon`, `paste_special` | Hammer's map check and its fixes, a new cordon, Paste Special, without their windows |
-| `compile_map`, `run_map`, `play_test` | compile the map, load it in the engine, play through steps |
-| `model_import`, `model_edit`, `model_compile`, `model_render` | import glTF/FBX models, edit .vmdl files, compile and render them in ModelDoc |
-| `particle_create`, `particle_live_edit`, `particle_compile`, `particle_render` | build and preview particle systems |
-| `cs_script` | TypeScript map scripts (`point_script`) for the addon |
-| `report_ready` | pre-release check of the map, with a fix for each problem |
-| `get_playbook` | step-by-step procedures for whole tasks (blockout a map, import a model, ...) |
+Ask your agent: `in cs2 mcp list all tools`
+Ask your agent at your own cost risk: `in cs2 mcp list all bind commands`
 
 ## Uninstalling
 
